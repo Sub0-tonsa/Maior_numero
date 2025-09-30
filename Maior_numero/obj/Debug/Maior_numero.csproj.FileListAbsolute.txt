@@ -1,0 +1,7 @@
+D:\home\giovanni_25325\Documents\Projetos\Maior_numero\bin\Debug\Maior_numero.exe.config
+D:\home\giovanni_25325\Documents\Projetos\Maior_numero\bin\Debug\Maior_numero.exe
+D:\home\giovanni_25325\Documents\Projetos\Maior_numero\bin\Debug\Maior_numero.pdb
+D:\home\giovanni_25325\Documents\Projetos\Maior_numero\obj\Debug\Maior_numero.csproj.AssemblyReference.cache
+D:\home\giovanni_25325\Documents\Projetos\Maior_numero\obj\Debug\Maior_numero.csproj.CoreCompileInputs.cache
+D:\home\giovanni_25325\Documents\Projetos\Maior_numero\obj\Debug\Maior_numero.exe
+D:\home\giovanni_25325\Documents\Projetos\Maior_numero\obj\Debug\Maior_numero.pdb
